@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">十字准星</string>
+    <string name="brand_overline">CROSSHAIR</string>
+    <string name="home_title">十字准星</string>
+    <string name="home_subtitle">始终显示，精准微调</string>
+
+    <string name="status_running">运行中</string>
+    <string name="status_stopped">未开启</string>
+    <string name="status_permission">待授权</string>
+
+    <string name="preview_badge">实时预览</string>
+    <string name="preview_note">黑色 · 实时位置</string>
+
+    <string name="overlay_title">悬浮准星</string>
+    <string name="overlay_description">开启后，黑色准星会固定显示在其他应用上层；旋转屏幕后会保留已调好的偏移。</string>
+    <string name="overlay_state_running">正在显示</string>
+    <string name="overlay_state_stopped">未开启</string>
+    <string name="overlay_state_permission">需要“显示在其他应用上层”权限</string>
+    <string name="action_start">开启悬浮准星</string>
+    <string name="action_grant">授权并开启</string>
+    <string name="action_stop">停止显示</string>
+
+    <string name="tuning_title">移动准星</string>
+    <string name="tuning_description">点击上下左右方向键移动准星，长按可连续移动。</string>
+    <string name="move_hint">点击中央图标可回到屏幕正中央</string>
+    <string name="reset_done">已回到屏幕中央</string>
+    <string name="cd_move_up">向上移动准星</string>
+    <string name="cd_move_down">向下移动准星</string>
+    <string name="cd_move_left">向左移动准星</string>
+    <string name="cd_move_right">向右移动准星</string>
+    <string name="cd_recenter">准星回到屏幕正中央</string>
+
+    <string name="shape_title">准星外形</string>
+    <string name="shape_description">调整线条粗细和准星长短，修改会立即生效。</string>
+    <string name="thickness_label">线条粗细</string>
+    <string name="length_label">准星长度</string>
+    <string name="shape_hint">长按 −/+ 可连续调整</string>
+    <string name="cd_thickness_decrease">减小线条粗细</string>
+    <string name="cd_thickness_increase">增大线条粗细</string>
+    <string name="cd_length_decrease">缩短准星</string>
+    <string name="cd_length_increase">加长准星</string>
+
+    <string name="footer_privacy">所有参数只保存在本机，不读取屏幕内容，也不收集任何数据。</string>
+    <string name="home_note">方向键每次移动准星一小步，长按可连续移动；准星外形可用 −/+ 调整。点击中央图标可将准星复位到屏幕正中央。旋转屏幕后会保留已调好的位置和外形。</string>
+
+    <string name="permission_denied">未获得悬浮窗权限，无法开启准星</string>
+    <string name="overlay_start_failed">无法显示悬浮准星，请确认已授予悬浮窗权限</string>
+    <string name="notification_channel_name">悬浮准星</string>
+    <string name="notification_channel_description">保持十字准星在其他应用上方显示</string>
+    <string name="notification_title">十字准星正在显示</string>
+    <string name="notification_text">点击返回应用，可调整准星位置</string>
+    <string name="notification_stop">停止</string>
+</resources>
